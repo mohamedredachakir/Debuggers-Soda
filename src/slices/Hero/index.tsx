@@ -148,7 +148,7 @@ const Hero = ({ slice }: HeroProps): JSX.Element => {
               <TextSplitter text="GIT YOUR FIX" />
             </h2>
             <div className="text-side-body mt-4 max-w-xl text-balance text-xl font-normal text-sky-50">
-              <p>Whether you're pushing to production or just starting your first hello world, Debuggers is the companion you need.</p>
+              <p>Whether you&apos;re pushing to production or just starting your first hello world, Debuggers is the companion you need.</p>
             </div>
           </div>
         </div>
